@@ -1,0 +1,52 @@
+﻿{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "ubuntu-debug",
+      "displayName": "Ubuntu 24.04 Debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/ubuntu-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "OpenCV_DIR": "${sourceDir}/../thirdParty/opencv/opencv-ubuntu/cmake/opencv4",
+        "ONNXRUNTIME_DIR": "${sourceDir}/..//thirdParty/onnxruntime/onnxruntime-ubuntu"
+      }
+    },
+    {
+      "name": "windows-debug",
+      "displayName": "Windows Debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/windows-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "OpenCV_DIR": "${sourceDir}/../thirdParty/opencv/opencv-windows/",
+        "ONNXRUNTIME_DIR": "${sourceDir}/..//thirdParty/onnxruntime/onnxruntime-windows"
+      }
+    },
+    {
+      "name": "arm-linux-debug",
+      "displayName": "ARM Linux Debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/arm-linux-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "OpenCV_DIR": "${sourceDir}/../thirdParty/sopencv/opencv-ubuntu/lib/cmake/opencv4",
+        "ONNXRUNTIME_DIR": "${sourceDir}/..//thirdParty/onnxruntime/onnxruntime-ubuntu"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "ubuntu-debug",
+      "configurePreset": "ubuntu-debug"
+    },
+    {
+      "name": "windows-debug",
+      "configurePreset": "windows-debug"
+    },
+    {
+      "name": "arm-linux-debug",
+      "configurePreset": "arm-linux-debug"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/pic">
+        <file>icon/error.png</file>
+        <file>icon/right.png</file>
+    </qresource>
+</RCC>

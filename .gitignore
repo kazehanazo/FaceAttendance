@@ -1,0 +1,21 @@
+# CMake
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Visual Studio
+.vs/
+
+# Debug symbols
+*.pdb
+*.ilk
+
+# Build output
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Logs
+*.log
